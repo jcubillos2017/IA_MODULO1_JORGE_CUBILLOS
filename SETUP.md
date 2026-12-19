@@ -2,8 +2,8 @@
 
 ## Sin inicio de sesión
 
-La aplicación **no pide usuario ni contraseña**: al abrir el frontend se
-entra directo al dashboard y se trabaja siempre como **Administrador**
+Al abrir el frontend se entra directo al dashboard y se trabaja siempre 
+como **Administrador**
 (acceso a todas las pantallas). El backend no exige token: todas las
 solicitudes, y sus registros de auditoría (`data_processing_log`), se
 atribuyen al usuario Admin por defecto (`DEFAULT_ADMIN_EMAIL`). No hay
@@ -95,7 +95,7 @@ Por defecto corre en `http://localhost:5173`, apuntando a
 - Carga manual de Excel: pantalla en `/admin/upload-excel` (solo Admin),
   respaldo si la ingesta automática por correo no procesó el archivo del
   mes.
-- Dominio real de producción: `https://informesoporte.presidencia.cl`
+- Dominio real de producción: 
   (configurado en `CORS_ORIGINS_RAW`).
 
 ## Pendiente / a definir según tu entorno real
